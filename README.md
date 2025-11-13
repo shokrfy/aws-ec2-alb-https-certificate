@@ -33,6 +33,7 @@ flowchart TD
     Client[Client (Browser)] -->|HTTPS (443)| ALB[Application Load Balancer (ALB)]
     ALB -->|HTTP (80) / HTTPS (443)| TG[Target Group]
     TG --> EC2[EC2 Instance(s)]
+
 ```
 
 ---
